@@ -1,5 +1,5 @@
 # This is unofficial fork of [pi-provider-crofai](https://github.com/nqh-packages/pi-provider-crofai)
-If you need original one, please visit [pi-coding-agent](https://github.com/nqh-packages/pi-provider-crofai)
+If you need original one, please visit [original-repo](https://github.com/nqh-packages/pi-provider-crofai)
 
 # pi-provider-crofai
 
